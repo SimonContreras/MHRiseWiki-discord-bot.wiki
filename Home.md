@@ -34,17 +34,20 @@
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/SimonContreras/MHRiseWiki-discord-bot/">
-    <img src="https://github.com/SimonContreras/MHRiseWiki-discord-bot/assets/bot-icon/hinoa_circle.png" alt="Logo" width="150" height="150">
-  </a>
+ 
 
-  <h2 align="center">Hinoa</h2>
+<h2 align="center">
+Hinoa Wiki
+</h2>
 
-  <p align="center">
+<h2 align="center">
+[[https://github.com/SimonContreras/MHRiseWiki-discord-bot/blob/main/assets/bot-icon/hinoa_circle.png | height=200px]]
+</h2>
+
+
+<p align="center">
     Monster Hunter Rise Wiki Discord bot
     <br/>
-    <a href="https://github.com/SimonContreras/MHRiseWiki-discord-bot"><strong>Explore the docs »</strong></a>
-    <br />
     <br />
     <!--<a href="https://github.com/SimonContreras/MHRiseWiki-discord-bot">View Demo</a>-->
     ·
