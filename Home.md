@@ -34,8 +34,8 @@
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/SimonContreras/MHRiseWiki-discord-bot">
-    <img src="assets/bot-icon/hinoa_circle.png" alt="Logo" width="150" height="150">
+  <a href="https://github.com/SimonContreras/MHRiseWiki-discord-bot/">
+    <img src="https://github.com/SimonContreras/MHRiseWiki-discord-bot/assets/bot-icon/hinoa_circle.png" alt="Logo" width="150" height="150">
   </a>
 
   <h2 align="center">Hinoa</h2>
